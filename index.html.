@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e8">
+  <title>RAE'S STUDIO | Nail Appointments</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="announcement">Thoughtful details. Beautiful nails. Made for you.</div>
+  <header>
+    <a class="brand" href="#home">RAE'S STUDIO</a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking">Booking</a>
+      <a class="nav-cta" href="#booking">Book an appointment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="padding:0">
+      <div class="hero-copy">
+        <span class="eyebrow">The nail experience</span>
+        <h1>A little detail.<br>A lasting feeling.</h1>
+        <p>Beautifully considered nail services, created around your style. Choose your service and reserve a time that works for you.</p>
+        <a class="button" href="#booking">Book your appointment</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Warm nude and brown abstract studio artwork">
+        <span class="art-caption">Simple. Polished. You.</span>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <span class="eyebrow">The menu</span>
+        <h2>Our services</h2>
+        <p>From a clean, simple finish to detailed nail art, find the service that feels like you.</p>
+      </div>
+      <div class="services">
+        <article class="service"><div><span class="service-number">01</span><h3>Gel Extensions</h3><p>Length and shape, finished to suit your style.</p></div><a href="#booking" data-service="Gel Extensions">Select service ↗</a></article>
+        <article class="service"><div><span class="service-number">02</span><h3>Gel Polish</h3><p>A smooth, glossy colour finish for your natural nails.</p></div><a href="#booking" data-service="Gel Polish">Select service ↗</a></article>
+        <article class="service"><div><span class="service-number">03</span><h3>Nail Art</h3><p>Personal details, accents and creative designs.</p></div><a href="#booking" data-service="Nail Art">Select service ↗</a></article>
+        <article class="service"><div><span class="service-number">04</span><h3>Polygel Nails</h3><p>Structured enhancements with a refined finish.</p></div><a href="#booking" data-service="Polygel Nails">Select service ↗</a></article>
+        <article class="service"><div><span class="service-number">05</span><h3>Builder Gel / BIAB</h3><p>Added structure and support for your natural nails.</p></div><a href="#booking" data-service="Builder Gel / BIAB">Select service ↗</a></article>
+        <article class="service"><div><span class="service-number">06</span><h3>Nail Removal</h3><p>Careful removal of existing nail enhancements.</p></div><a href="#booking" data-service="Nail Removal">Select service ↗</a></article>
+      </div>
+    </section>
+
+    <section id="gallery" style="background:#f5f0e8">
+      <div class="section-head">
+        <span class="eyebrow">A little inspiration</span>
+        <h2>The details matter</h2>
+        <p>A space for your favourite sets and recent work. These sample panels can be replaced with your own nail photographs.</p>
+      </div>
+      <div class="gallery-strip" aria-label="Gallery placeholders">
+        <div class="gallery-tile">01</div><div class="gallery-tile">02</div><div class="gallery-tile">03</div>
+      </div>
+    </section>
+
+    <section class="booking-wrap" id="booking">
+      <div class="booking-grid">
+        <div class="booking-intro">
+          <span class="eyebrow">Reserve your time</span>
+          <h2>Your next set starts here.</h2>
+          <p>Complete the appointment request and Rae's Studio can confirm availability and the deposit required for your selected service.</p>
+          <div class="policy-note"><strong>Booking note</strong><br>A deposit will be required to secure a confirmed appointment. The deposit is non-refundable and will be deducted from your final service cost. Full payment instructions and policies will be shown when online booking is connected.</div>
+        </div>
+        <form id="bookingForm">
+          <div class="field">
+            <label for="service">Choose a service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Gel Extensions</option><option>Gel Polish</option><option>Nail Art</option>
+              <option>Polygel Nails</option><option>Builder Gel / BIAB</option><option>Nail Removal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="appointmentType">Appointment type</label>
+            <select id="appointmentType" name="appointmentType" required>
+              <option value="">Choose one</option><option>Studio appointment</option><option>Home service</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="inspiration">Inspiration photos (optional)</label>
+            <input id="inspiration" name="inspiration" type="file" accept="image/*" multiple>
+            <p class="hint">You can select more than one image. File upload will be enabled when the booking system is connected.</p>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="time">Preferred time</label><input id="time" name="time" type="time" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Full name" required></div>
+            <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" placeholder="Your phone number" required></div>
+          </div>
+          <div class="field"><label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Tell us about your preferred style or any details..."></textarea></div>
+          <button class="button form-submit" type="submit">Send appointment request</button>
+          <div class="form-message" id="formMessage" role="status">This is a preview only. Your request has not been sent or saved yet. We'll connect the booking form to the database and confirmation system next.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><div class="brand">RAE'S STUDIO</div><p>Thoughtful details. Beautiful nails.</p></div>
+    <a href="#home">Back to top ↑</a>
+    <p>© <span id="year"></span> Rae's Studio</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
